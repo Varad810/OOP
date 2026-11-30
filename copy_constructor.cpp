@@ -29,6 +29,3 @@ int main() {
     c.name = "Rahul";
     cout << a.name << " " << c.name << " " << endl;
 }
-
-
-// git add copy_constructor.cpp
