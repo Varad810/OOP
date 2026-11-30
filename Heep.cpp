@@ -5,7 +5,7 @@ using namespace std;
 class Student {
 public:
     string name;
-    Student(string n) : name(n){ 
+    Student(string n) : name(n){ // name(n) == this->name = n; 
         cout << name << " created\n";
     }
 
@@ -15,12 +15,12 @@ public:
 };
 
 int main() {
-    Student a("StackStudent");
-    Student *p = new Student("HeapStudent");
+    Student a("StackStudent"); 
+    Student *p = new Student("HeapStudent"); 
 
     cout << p->name << endl;
 
-    delete p;    
-     
-    cout << "main ends\n";
+    delete p;  
+
+    cout << "main ends\n"; 
 }
